@@ -20,7 +20,7 @@ Estudante de Ciência da COmputação com interesse em Infraestrutura, DevOps e 
 <div align="center">
 <img src="https://media.discordapp.net/attachments/753334319686090822/1580606055916765194/linux-logo-11609367586ylouiw3chu-2044498312.png?ex=6b1c1599&is=6b1ac419&hm=69dd643e8d8b88172b3ea17dbbfe9eb49dce177562f1cf10f4587af2cfd6ad02&format=webp&quality=lossless&width=751&height=768" height="70" alt="Linux" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://commons.wikimedia.org/wiki/File:Windows_logo_-_2012.png" height="64" alt="Windows" />
+<img src="https://media.discordapp.net/attachments/753334319686090822/1580606268253544629/Windows-Logo-PNG-Clipart-1602707555.png?ex=6b1c15cc&is=6b1ac44c&hm=5440bd826c6b31c0754f6bb52c08480ab60286ad5df8e6f026fe14442704f383&format=webp&quality=lossless&width=768&height=768" height="64" alt="Windows" />
 </div>
  
 ## 👨‍💻 Linguagens
