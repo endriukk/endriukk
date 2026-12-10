@@ -18,9 +18,9 @@ Estudante de Ciência da COmputação com interesse em Infraestrutura, DevOps e 
 ## 💻 Sistemas operacionais
  
 <div align="center">
-<img src="./assets/linux.png" height="70" alt="Linux" />
+<img src="file:///C:/Users/endrio/Pictures/Fotos%20Gerais/linux-logo-11609367586ylouiw3chu-2044498312.png" height="70" alt="Linux" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="./assets/windows.png" height="64" alt="Windows" />
+<img src="file:///C:/Users/endrio/Pictures/Fotos%20Gerais/Windows-Logo-PNG-Clipart-1602707555.png" height="64" alt="Windows" />
 </div>
  
 ## 👨‍💻 Linguagens
@@ -33,7 +33,7 @@ Estudante de Ciência da COmputação com interesse em Infraestrutura, DevOps e 
 ## 🛠️ Tecnologias
  
 <div align="center">
-<img src="https://img.shields.io/badge/CachyOS-0d1117?style=for-the-badge&logo=archlinux" alt="Arch" />
+<img src="https://img.shields.io/badge/Arch-0d1117?style=for-the-badge&logo=archlinux" alt="Arch" />
 <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git" alt="Git" />
 </div>
  
