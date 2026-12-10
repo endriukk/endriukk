@@ -11,9 +11,9 @@
  
 Estudante de Ciência da Computação com interesse em Infraestrutura, DevOps e Cloud.
  
-- 🎓 Estudante da **UniJorge**
+- 🎓 Estudante da Unijorge
 - 🐧 Entusiasta de Linux
-- 🇧🇷 🇺🇸 🇪🇸 Línguas
+- Línguas faladas: 🇧🇷 🇺🇸 🇪🇸
  
 ## 💻 Sistemas operacionais
  
