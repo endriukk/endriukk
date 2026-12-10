@@ -1,7 +1,6 @@
 <div align="center">
  
-<!-- Quer um GIF de Naruto? Troque o caminho abaixo pelo link do GIF -->
-<img src="./assets/banner.svg" width="100%" alt="Êndrio - banner" />
+<img src="https://mx.pinterest.com/pin/871516965402677568/" />
  
 <a href="https://www.linkedin.com/in/endrio-pedra-ba3a73290"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://github.com/endriukk"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github" alt="GitHub" /></a>
@@ -34,8 +33,7 @@ Estudante de Ciência da COmputação com interesse em Infraestrutura, DevOps e 
 ## 🛠️ Tecnologias
  
 <div align="center">
-<img src="https://img.shields.io/badge/CachyOS-0d1117?style=for-the-badge&logo=archlinux" alt="CachyOS" />
-<img src="https://img.shields.io/badge/Fedora-0d1117?style=for-the-badge&logo=fedora" alt="Fedora" />
+<img src="https://img.shields.io/badge/CachyOS-0d1117?style=for-the-badge&logo=archlinux" alt="Arch" />
 <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git" alt="Git" />
 </div>
  
