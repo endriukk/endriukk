@@ -18,9 +18,9 @@ Estudante de Ciência da COmputação com interesse em Infraestrutura, DevOps e 
 ## 💻 Sistemas operacionais
  
 <div align="center">
-<img src="file:///C:/Users/endrio/Pictures/Fotos%20Gerais/linux-logo-11609367586ylouiw3chu-2044498312.png" height="70" alt="Linux" />
+<img src="https://media.discordapp.net/attachments/753334319686090822/1580606055916765194/linux-logo-11609367586ylouiw3chu-2044498312.png?ex=6b1c1599&is=6b1ac419&hm=69dd643e8d8b88172b3ea17dbbfe9eb49dce177562f1cf10f4587af2cfd6ad02&format=webp&quality=lossless&width=751&height=768" height="70" alt="Linux" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="file:///C:/Users/endrio/Pictures/Fotos%20Gerais/Windows-Logo-PNG-Clipart-1602707555.png" height="64" alt="Windows" />
+<img src="https://commons.wikimedia.org/wiki/File:Windows_logo_-_2012.png" height="64" alt="Windows" />
 </div>
  
 ## 👨‍💻 Linguagens
