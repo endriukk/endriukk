@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://mx.pinterest.com/pin/871516965402677568/" />
+<img src="https://cdn.discordapp.com/attachments/753334319686090822/1580606456472932352/4c3e437ef72baaa2022b749ff9e1f5f6.gif?ex=6b1c15f9&is=6b1ac479&hm=773689d7f1d26201ffb8be9c3cbb140cb6f74f984431344a238c8be593500d2d&" />
  
 <a href="https://www.linkedin.com/in/endrio-pedra-ba3a73290"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://github.com/endriukk"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github" alt="GitHub" /></a>
