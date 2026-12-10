@@ -9,7 +9,7 @@
  
 ## 🍃
  
-Estudante de Ciência da COmputação com interesse em Infraestrutura, DevOps e Cloud.
+Estudante de Ciência da Computação com interesse em Infraestrutura, DevOps e Cloud.
  
 - 🎓 Estudante da **UniJorge**
 - 🐧 Entusiasta de Linux
